@@ -16,7 +16,6 @@ An end-to-end machine learning project designed to predict telecommunications cu
 - Databricks Free Edition
 - Unity Catalog
 - PySpark
-- Delta Lake
 - Python
 - Pandas and NumPy
 - Scikit-learn
@@ -87,7 +86,7 @@ The SQL dashboard provides customer risk segmentation, historical churn analysis
 
 ## Automated Workflow
 
-![Customer_churn_2](flow.png)
+![Customer_churn_2](Visual%20Data%20Prep.png)
 
 ## How to Run
 
