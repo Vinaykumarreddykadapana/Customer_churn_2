@@ -83,7 +83,7 @@ The SQL dashboard provides customer risk segmentation, historical churn analysis
 
 ## Dashboard
 
-![Customer Churn Dashboard](docs/customer_churn_dashboard.png)
+![Customer Churn Dashboard](Dash board.png
 
 ## Automated Workflow
 
