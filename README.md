@@ -87,7 +87,7 @@ The SQL dashboard provides customer risk segmentation, historical churn analysis
 
 ## Automated Workflow
 
-![Databricks Workflow]
+![Customer_churn_2](flow.png)
 
 ## How to Run
 
